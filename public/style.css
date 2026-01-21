@@ -1,0 +1,22 @@
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans");
+
+* {
+    font-family: "Open Sans", sans-serif;
+    font-size: 14pt;
+}
+
+body {
+    background: #eee;
+    color: #222;
+    margin: 0 auto;
+    width: 900px;
+}
+
+a {
+    color: rgb(104, 95, 49);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
